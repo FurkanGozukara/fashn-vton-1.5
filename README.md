@@ -1,3 +1,60 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# FASHN VTON v1.5: AI Virtual Try-On Without Segmentation Masks
+
+**Virtual try-on code by FASHN AI: one photo of a person and one of a garment become a photo of the person wearing it, with about 2 GB of model weights and no mask needed.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=m4pcIeAVQD0"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the SECourses 1-click installers, files and updates from Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [fashn-AI/fashn-vton-1.5](https://github.com/fashn-AI/fashn-vton-1.5)
+
+FASHN VTON v1.5 is a virtual try-on model by FASHN AI. It takes a person and a garment, as a model photo or a flat product shot, and creates the picture directly in pixels, without a segmentation mask.
+
+Our own try-on installers use another model, IDM-VTON, and our ComfyUI workflow transfers clothes with FLUX; both are linked below.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=m4pcIeAVQD0"><img src="https://img.youtube.com/vi/m4pcIeAVQD0/maxresdefault.jpg" width="100%" alt="IDM-VTON: The Most Amazing Virtual Clothing Try On Application - Open Source - 1 Click Install &amp; Use"></a><br><a href="https://www.youtube.com/watch?v=m4pcIeAVQD0"><b>IDM-VTON: The Most Amazing Virtual Clothing Try On Application - Open Source - 1 Click Install &amp; Use</b></a><br><a href="https://furkangozukara.com/videos/idm-vton-the-most-amazing-virtual-clothing-try-on-application-open/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=LeHfgq_lAXU"><img src="https://img.youtube.com/vi/LeHfgq_lAXU/maxresdefault.jpg" width="100%" alt="IDM-VTON: The Most Amazing Virtual Clothing Try On Application - RunPod - Massed Compute - Kaggle"></a><br><a href="https://www.youtube.com/watch?v=LeHfgq_lAXU"><b>IDM-VTON: The Most Amazing Virtual Clothing Try On Application - RunPod - Massed Compute - Kaggle</b></a><br><a href="https://furkangozukara.com/videos/idm-vton-the-most-amazing-virtual-clothing-try-on-application-runpod/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ZzYnhKeaJBs"><img src="https://img.youtube.com/vi/ZzYnhKeaJBs/maxresdefault.jpg" width="100%" alt="2 One-Click ComfyUI Workflows: AI Clothing Transfer + Photo to 3D Figure (FLUX)"></a><br><a href="https://www.youtube.com/watch?v=ZzYnhKeaJBs"><b>2 One-Click ComfyUI Workflows: AI Clothing Transfer + Photo to 3D Figure (FLUX)</b></a><br><a href="https://furkangozukara.com/videos/put-any-clothing-on-a-new-ai-person-then-turn-photos-into-3d-figures/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [ComfyUI Clothing Transfer & 3D Figure Workflows: 1-Click Tutorial](https://furkangozukara.com/apps/comfyui-clothing-transfer-3d-figure-workflows-1-click-tutorial/): ComfyUI workflows that transfer any clothing onto a new person and turn any person into a 3D toy figure, installed in 1 click and run with FLUX Dev models.
+- [AI Image Generation and Editing Apps](https://furkangozukara.com/topics/ai-image/): Text-to-image and image editing apps and guides: Qwen Image, FLUX, HiDream, SANA, Forge, Automatic1111, InstantID, IC-Light, background removal and more.
+
+## 🧩 Related SECourses apps and posts
+
+- **[IDM-VTON Virtual Try-On App: Windows, Cloud & Free Kaggle Installers](https://www.patreon.com/posts/122718239)**: IDM-VTON virtual try-on app that puts any clothing, and even objects, onto a person photo, with FP16 for the best results or 4-bit quantization for low VRAM. ([guide](https://furkangozukara.com/apps/idm-vton-virtual-try-on-app-windows-cloud-free-kaggle-installers/))
+- **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**: ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models. ([guide](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # FASHN VTON v1.5: Efficient Maskless Virtual Try-On in Pixel Space
 
 <div align="center">
